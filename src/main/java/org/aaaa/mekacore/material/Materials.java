@@ -687,6 +687,30 @@ public class Materials {
                 .component("3x tin", "1x silver", "4x glowstone")
                 .register();
 
+        MaterialRegistry.create("osmic-brass")
+                .display("Osmic-Brass")
+                .color(0x846F6C).iconSet(MaterialSet.METALLIC)
+                .ingot()
+                .flags(BASIC).infusion()
+                .component("1x brass", "1x osmium")
+                .register();
+
+        MaterialRegistry.create("refined_glowstone")
+                .display("Refined Glowstone")
+                .color(0xFCFAC8).iconSet(MaterialSet.METALLIC)
+                .ingot().molten(2650)
+                .flags(concat(EXTENDED, MaterialFlag.NO_DUST))
+                .component("1x glowstone", "1x diamond")
+                .register();
+
+        MaterialRegistry.create("refined_obsidian")
+                .display("Refined Obsidian")
+                .color(0x8067AA).iconSet(MaterialSet.METALLIC)
+                .ingot().molten(2650)
+                .flags(EXTENDED)
+                .component("1x obsidian", "1x diamond")
+                .register();
+
         MaterialRegistry.create("signalum")
                 .display("Signalum")
                 .color(0xE99317).iconSet(MaterialSet.SHINY)

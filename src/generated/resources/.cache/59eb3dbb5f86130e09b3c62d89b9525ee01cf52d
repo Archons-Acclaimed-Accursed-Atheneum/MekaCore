@@ -1,4 +1,4 @@
-// 1.21.1	2026-12-06T11:41:47.1468982	Loot Tables
+// 1.21.1	2026-12-06T17:10:28.060740914	Loot Tables
 342761f1c945ba8485962d6a1928ba06f53a4770 data/mekacore/loot_table/blocks/aluminum_block.json
 5776652152b4489f986cc9945af05e416d09e84f data/mekacore/loot_table/blocks/awakened_draconium_block.json
 301f6a2ef92f11689e05ca028469509b1d80a80a data/mekacore/loot_table/blocks/beryllium_block.json
@@ -30,10 +30,13 @@ fe8d1a6859dbeb47e2b9662dacceadf96ccd8733 data/mekacore/loot_table/blocks/magnesi
 b067a52d486870d07a52f1a9db4a27ee0033439b data/mekacore/loot_table/blocks/netherite_block.json
 ae58268c2fad470391353bd4ab218a2dd948e87b data/mekacore/loot_table/blocks/neutronium_block.json
 814f9aa30d4f3e20da867ec218036d82fe79d4c7 data/mekacore/loot_table/blocks/nickel_block.json
+83f445af08dcc2c636f61996914a94f204636020 data/mekacore/loot_table/blocks/osmic-brass_block.json
 397e03bde79590582275218c3a45dbb384dbccd9 data/mekacore/loot_table/blocks/osmium_block.json
 5eb759a4ccbe9d5ccc29d1ad719ca1cebd01b04e data/mekacore/loot_table/blocks/palladium_block.json
 239621e2b35d5c1ff69b22bbaf902ec9fdb596e0 data/mekacore/loot_table/blocks/platinum_block.json
 eaa19db42c344e37d21cab873769cc532dde0304 data/mekacore/loot_table/blocks/potassium_block.json
+dcd3e293bb9b192059fc69a17f14b3c26cc5f3d3 data/mekacore/loot_table/blocks/refined_glowstone_block.json
+0dae55b1751f5a9b1abd319ea698950d778d671c data/mekacore/loot_table/blocks/refined_obsidian_block.json
 119388a042deb2b5a3d6965edccfc27d8ba78511 data/mekacore/loot_table/blocks/signalum_block.json
 41d25e14371294c99991307ce5366a26cb893e03 data/mekacore/loot_table/blocks/silicon_block.json
 95d0d8681fa4941a830a92de915c82d41c7dc366 data/mekacore/loot_table/blocks/silver_block.json

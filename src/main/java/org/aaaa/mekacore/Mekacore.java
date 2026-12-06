@@ -1,10 +1,12 @@
 package org.aaaa.mekacore;
 
 import com.mojang.logging.LogUtils;
+import io.wispforest.accessories.api.client.AccessoriesRendererRegistry;
 import net.minecraft.resources.ResourceLocation;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.client.event.TextureAtlasStitchedEvent;
+import org.aaaa.mekacore.client.DarrelRenderer;
 import org.aaaa.mekacore.material.MaterialTooltips;
 import org.aaaa.mekacore.material.Materials;
 import org.aaaa.mekacore.registry.*;
@@ -27,5 +29,11 @@ public class Mekacore {
         MekaChemicals.register(modEventBus);
         MaterialTooltips.register();
         MekaCreativeTabs.register(modEventBus);
+
+        AccessoriesRendererRegistry.registerRenderer(
+                net.minecraft.core.registries.BuiltInRegistries.ITEM
+                        .get(net.minecraft.resources.ResourceLocation.parse("mekacore:darrel")),
+                DarrelRenderer::new
+        );
     }
 }

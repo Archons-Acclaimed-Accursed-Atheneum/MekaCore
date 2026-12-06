@@ -3,10 +3,8 @@ package org.aaaa.mekacore.registry;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.BlockItem;
-import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.SoundType;
-import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredItem;
@@ -16,6 +14,7 @@ import org.aaaa.mekacore.block.MaterialBlock;
 import org.aaaa.mekacore.material.Material;
 import org.aaaa.mekacore.material.MaterialFlag;
 import org.aaaa.mekacore.material.MaterialRegistry;
+import org.aaaa.mekacore.block.DarrelBlock;
 
 import java.util.HashMap;
 import java.util.Map;
@@ -29,6 +28,15 @@ public class MekaBlocks {
             DeferredRegister.createItems(Mekacore.MODID);
 
     public static final Map<String, DeferredBlock<Block>> MATERIAL_BLOCKS = new HashMap<>();
+
+    public static final DeferredBlock<DarrelBlock> DARREL =
+            BLOCKS.register("darrel", DarrelBlock::new);
+
+    public static final DeferredItem<BlockItem> DARREL_ITEM =
+            BLOCK_ITEMS.registerItem(
+                    "darrel",
+                    props -> new BlockItem(DARREL.get(), props)
+            );
 
     // block tiers matching your JS logic
     private static final java.util.Set<String> IRON_TIER = java.util.Set.of(

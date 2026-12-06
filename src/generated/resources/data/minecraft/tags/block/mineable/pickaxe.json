@@ -36,6 +36,7 @@
     "mekacore:calcium_block",
     "mekacore:potassium_block",
     "mekacore:hard_carbon_block",
+    "mekacore:refined_obsidian_block",
     "mekacore:platinum_block",
     "mekacore:boron_block",
     "mekacore:bronze_block",
@@ -48,6 +49,8 @@
     "mekacore:neutronium_block",
     "mekacore:lumium_block",
     "mekacore:beryllium_block",
+    "mekacore:osmic-brass_block",
+    "mekacore:refined_glowstone_block",
     "mekacore:thermoconducting_block"
   ]
 }

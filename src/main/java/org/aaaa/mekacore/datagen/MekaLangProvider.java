@@ -23,6 +23,8 @@ public class MekaLangProvider extends LanguageProvider {
     @Override
     protected void addTranslations() {
         add("itemGroup.mekacore.materials", "&[draconium]M&[gold]e&[diamond]k&[zinc]a&[redstone]C&[cobalt]o&[niter]r&[extreme]e &[iron]Materials");
+        add("block.mekacore.darrel", "&[gold]Darrel");
+        add("tooltip.mekacore.darrel", "&[gold]Composition: :3");
 
         MekaItems.MATERIAL_ITEMS.forEach((key, holder) -> {
             Material mat = ((MaterialItem) holder.get()).getMaterial();

@@ -10,6 +10,7 @@
     "mekacore:stainless_steel_screw",
     "mekacore:signalum_screw",
     "mekacore:lithium_screw",
+    "mekacore:refined_glowstone_screw",
     "mekacore:aluminum_screw",
     "mekacore:thorium_screw",
     "mekacore:magnesium_screw",
@@ -18,6 +19,7 @@
     "mekacore:uranium_screw",
     "mekacore:gold_screw",
     "mekacore:igneous_alloy_screw",
-    "mekacore:netherite_screw"
+    "mekacore:netherite_screw",
+    "mekacore:refined_obsidian_screw"
   ]
 }

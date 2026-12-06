@@ -1,5 +1,6 @@
-// 1.21.1	2026-12-06T13:40:12.7742437	Tags for minecraft:item mod id mekacore
-0e948b1a8a79b2178b6d57cffbc4c5047f06865c data/c/tags/item/bolts.json
+// 1.21.1	2026-12-06T18:06:36.869440822	Tags for minecraft:item mod id mekacore
+91d356941c6326bc17ceffece471f6c19723cd63 data/accessories/tags/item/hat.json
+ce92e670ddf94add8b36f5ad88e9230da5452b23 data/c/tags/item/bolts.json
 24546f93248a05e28b2e76e53291a43b85ab5d6c data/c/tags/item/bolts/aluminum.json
 493dc8acb1ecefa9b99367e62123960be172ae4b data/c/tags/item/bolts/boron.json
 b44b694aed091691ccc278ba9826e8302433a1ff data/c/tags/item/bolts/copper.json
@@ -14,12 +15,14 @@ b07c7da0f826870ce9fed4f0682a4ae0816159f2 data/c/tags/item/bolts/lithium.json
 16b1a3b1620cae2972d284123f1b14c4fee648e0 data/c/tags/item/bolts/netherite.json
 fbacaa4023d3ea845cc5b6a9d831f49d51576d4a data/c/tags/item/bolts/neutronium.json
 bfaaa32fe656930cc7aacf813b3c414f46df0eca data/c/tags/item/bolts/osmium.json
+f7d8a93eacfc43454d4905bcae02f297f72e99a1 data/c/tags/item/bolts/refined_glowstone.json
+2373753383ab2292cc86935d132c28b959045e5f data/c/tags/item/bolts/refined_obsidian.json
 40178e6187fc2a96d89786c6267f6f1c9475a440 data/c/tags/item/bolts/signalum.json
 0ca9728a469023bce0d1390f304aec2316c7e028 data/c/tags/item/bolts/stainless_steel.json
 052bed57c6a5ace1a5fdd7d929260dae0adf45f1 data/c/tags/item/bolts/steel.json
 f6c3c39899a24df3526f6ed6342997dc30700931 data/c/tags/item/bolts/thorium.json
 bf26f4182eec5686dcac4619235fefc6a955c319 data/c/tags/item/bolts/uranium.json
-e46326fbcf4247880c2b0f9c541834f6b3cffcdf data/c/tags/item/dense_plates.json
+486ebf971a9aa71985f43d4e52b9fabf29ba97da data/c/tags/item/dense_plates.json
 6752d5874bf1fc128508e541353a26078c71e08c data/c/tags/item/dense_plates/aluminum.json
 8b2404db264865559e05087e75dab6a7f6782222 data/c/tags/item/dense_plates/boron.json
 a3f803e788a9e721cf68a0ecf5aa312719e975f0 data/c/tags/item/dense_plates/copper.json
@@ -34,12 +37,14 @@ a499ec00719264d2da900da094d529afd369bafb data/c/tags/item/dense_plates/lumium.js
 28340ccbc280ceca76f25547a575f8ac09c2bb09 data/c/tags/item/dense_plates/netherite.json
 b6c80781cb314bd24464fd4ddf343fcf1e153780 data/c/tags/item/dense_plates/neutronium.json
 4e2321efcde722b3148ef252589abdb5385e15a0 data/c/tags/item/dense_plates/osmium.json
+6dd80bdc354fba3864dd9c7ccd0cb98a5c59b6b1 data/c/tags/item/dense_plates/refined_glowstone.json
+72d1aabdeea4601cd8604019a657f9c263a02413 data/c/tags/item/dense_plates/refined_obsidian.json
 3202af3a333c04892cf3055840ffd517aae9509f data/c/tags/item/dense_plates/signalum.json
 a08d2a1ab6094dca0aeb84143de874021ff09345 data/c/tags/item/dense_plates/stainless_steel.json
 05881acd5ee9d4c58de237d157aeff8d9511d003 data/c/tags/item/dense_plates/steel.json
 8082578ee26807f9de69fd1f9d94e2d3375f061d data/c/tags/item/dense_plates/thorium.json
 243cc067f76f8ff740a7240a026ed61fac2f5d2f data/c/tags/item/dense_plates/uranium.json
-9b867caa32c4af68c1ec0d4fd2104afa4577043f data/c/tags/item/double_plates.json
+2edb3f765a855cd3192b4ba2585e1efa87e682c9 data/c/tags/item/double_plates.json
 609842f56201761f24ee99bce0ae51615b462981 data/c/tags/item/double_plates/aluminum.json
 1508f7bc48f0b65dd36a035be1cd9a3f214e3aca data/c/tags/item/double_plates/boron.json
 ed1c61fbb05405840b1165865f87f5e11904b292 data/c/tags/item/double_plates/copper.json
@@ -54,12 +59,14 @@ d34d822a20370062c28b2df2331f3c13a8a28034 data/c/tags/item/double_plates/iridium.
 0a92f411d3f7079af1be8ecdc4daea76a78ddf8f data/c/tags/item/double_plates/netherite.json
 c883baf3faea7911e3c307796313061c8532e7ce data/c/tags/item/double_plates/neutronium.json
 e3fb2393d2913c0e8959e3533d26a99597a832f1 data/c/tags/item/double_plates/osmium.json
+e4c306db405573e48adc8a423f0d63110a40d3f3 data/c/tags/item/double_plates/refined_glowstone.json
+333542eec44015428d8327aca760bacd27b2a68e data/c/tags/item/double_plates/refined_obsidian.json
 99e349c24553aa9538b3ed9fec2af6fa2286a0b5 data/c/tags/item/double_plates/signalum.json
 14c5cb9eb0db237f3172e915467901899ca65bc7 data/c/tags/item/double_plates/stainless_steel.json
 19b47fa33401090dbe70d83e7a07c721f54790a4 data/c/tags/item/double_plates/steel.json
 e0f425f61f6cb791864a9a11314d7e55ac526836 data/c/tags/item/double_plates/thorium.json
 67fdfc698e4dac847f32c0353b74ac9ccd067d2f data/c/tags/item/double_plates/uranium.json
-85c4640e1f23759f3a13b9984ddb73573c016301 data/c/tags/item/dusts.json
+fa7adad9c87bb190b9ab2813c0d5bb3d7db13afd data/c/tags/item/dusts.json
 4f6954b3e8542cca74bc75d15cd16b42a15856d7 data/c/tags/item/dusts/albite.json
 09486b12404aa35d594abee54fe5abc7a4fce6a5 data/c/tags/item/dusts/aluminum.json
 41b10fbe71ec30d434ded6864056bc00c0c5713f data/c/tags/item/dusts/andesite.json
@@ -85,8 +92,8 @@ c7f16e0bd74d4633fd150a6d36bc72e8c4d34819 data/c/tags/item/dusts/constantan.json
 21e5ffda3066e254de3a81e2fd7efe76b494ee81 data/c/tags/item/dusts/diorite.json
 1f32122f67ed1999a19c4483719e0f21a3104b0f data/c/tags/item/dusts/draconium.json
 e1fb5166c14476fdcc0bd71fde53754d4ff4f9e0 data/c/tags/item/dusts/electrum.json
-a20e91514fb3459f9c24961092ff49388c90d25f data/c/tags/item/dusts/enderium.json
 b59df7ef294c5528f5c3a312bbd06462b08e9dd7 data/c/tags/item/dusts/ender_pearl.json
+a20e91514fb3459f9c24961092ff49388c90d25f data/c/tags/item/dusts/enderium.json
 78c05d0ab637da023d5f51261572727e64c60e1b data/c/tags/item/dusts/extreme.json
 c23e2800f27eeabe7273ea58d6bd9e798f2d1924 data/c/tags/item/dusts/ferroboron.json
 ebb9f3c3b69eaa95e964de471253c270ea3b5b1e data/c/tags/item/dusts/glowstone.json
@@ -111,6 +118,7 @@ e474578f5c8b3f7679832bc6beecbd3e109dcca8 data/c/tags/item/dusts/neutronium.json
 3070fe8b6c2b5a3c45c6195793bf97ea26cf6df9 data/c/tags/item/dusts/niter.json
 100c2a832dbff064ef04fdace2889288ff56b7e9 data/c/tags/item/dusts/obsidian.json
 43d202ee8644ff3348f1450ea098862576eacd6d data/c/tags/item/dusts/orthoclase.json
+f369b61a3f90971d5626cc4887f72423dcec6970 data/c/tags/item/dusts/osmic-brass.json
 6e0364c5b01bcb964eec2c06fcb0250a8c936968 data/c/tags/item/dusts/osmium.json
 9c3e37d8033fa66094d40a73a41da2f5a38a12cf data/c/tags/item/dusts/palladium.json
 c9f9f4957bde496015bd2148e96f49fd0a217e16 data/c/tags/item/dusts/phosphorus.json
@@ -120,6 +128,7 @@ ef6ca946f447770af0185353c9bcb337647cf9c7 data/c/tags/item/dusts/potassium.json
 da18ce0c1cb7a8f7b1a63eeacbc4c7200da5765a data/c/tags/item/dusts/pyrochlore.json
 6c11ec4fe719714e870082b8637f9800ac351a6c data/c/tags/item/dusts/quartz.json
 ff7cd6df5a5c8ac2c45ffdbb2d6f8c917c79059e data/c/tags/item/dusts/redstone.json
+5c143a07e30c7d5c20476e92fb91436e1595c68a data/c/tags/item/dusts/refined_obsidian.json
 9824790e6ca77861596c96f19c7969a5e5d83242 data/c/tags/item/dusts/ruby.json
 b171ee9bd883c08fc163f8caa8cf7951401adf82 data/c/tags/item/dusts/signalum.json
 9da78dc77e61b1013ba06b2ec6c349025ade3dbc data/c/tags/item/dusts/silicon.json
@@ -144,7 +153,7 @@ e97ed9e958b7311540e89c1b5a299edd89b59b30 data/c/tags/item/foils/copper.json
 f8c7ba43eeef7efc11b0b44b4dddeff7c99150fc data/c/tags/item/foils/iron.json
 0632fbc52dea2c57cdccd69a235fd6eb79fc306d data/c/tags/item/foils/stainless_steel.json
 04e22f1c706bca6b384417cc7fafafa3259c2a1e data/c/tags/item/foils/steel.json
-c23555e6dea280232ef7fb8bdfd375356245ec83 data/c/tags/item/gears.json
+df55271aa21feac47d6c252837d26ecefa6ea721 data/c/tags/item/gears.json
 118e688b8cefea68178d97bb59827996f921ceae data/c/tags/item/gears/aluminum.json
 39e59e043b2a6151d5b71d5efb28fa5d8133c5c7 data/c/tags/item/gears/boron.json
 db2ea1ef865fe611a6a53aa2e6fa9acb46cad9fa data/c/tags/item/gears/copper.json
@@ -159,6 +168,8 @@ cf1dc1afcecf122f5421c5c8343829e92dc8d4fb data/c/tags/item/gears/magnesium.json
 a537723c37c68a5048a86745a93a3c46f5d386e6 data/c/tags/item/gears/netherite.json
 b49160f55c90704eca24043139d0ef8f76f2ba0d data/c/tags/item/gears/neutronium.json
 566b8942f7d4a2fd27069aa7151066049f808cb2 data/c/tags/item/gears/osmium.json
+59b2fe9d649b1becd359fa3dde22acb9d371f5e1 data/c/tags/item/gears/refined_glowstone.json
+a276286706bc3b7892f17cb1ed05e7b417454a86 data/c/tags/item/gears/refined_obsidian.json
 8e91b35e0699086ce5b8c32fb0481f436102edec data/c/tags/item/gears/signalum.json
 63f7f941ebb70b8f7abfc2260e2dfea1b8ef7e2d data/c/tags/item/gears/stainless_steel.json
 cbbb35cd8aaeb515921f9763616c47bb6d51887a data/c/tags/item/gears/steel.json
@@ -172,7 +183,7 @@ c97228313766c10deef6260d7fe0ff471877ee8f data/c/tags/item/gems/pyrite.json
 c542203f88818ecbebb3d0411eb596760654f38d data/c/tags/item/gems/pyrochlore.json
 4b1aac8e63b0da7a517409e78080b592cf7e7720 data/c/tags/item/gems/quartz.json
 4d0e941087ac1e008e459de69dd349f7009bef50 data/c/tags/item/gems/ruby.json
-fca4df3e3c564003b1380d7ecd400e864f12cc68 data/c/tags/item/ingots.json
+30885d9a52cac31e416e01ab811cc06b02792e77 data/c/tags/item/ingots.json
 2d31ceee45cc513251e604c674f6282480fb6050 data/c/tags/item/ingots/aluminum.json
 e8f4e6a44a854a206a62001921089d16e234ab69 data/c/tags/item/ingots/aluminum_hot.json
 e7710793e9b5f9889ce1e730c77e276ea43967b3 data/c/tags/item/ingots/awakened_draconium.json
@@ -234,6 +245,8 @@ d6f4d06cc32f2108c8ffac3752348820bd8e2141 data/c/tags/item/ingots/neutronium_hot.
 f681b3a692161c8ee641a6409bf75e3b00137f8f data/c/tags/item/ingots/nickel.json
 0b430529169c87bc1c549edda6464e1d18d8bfe4 data/c/tags/item/ingots/niobium.json
 1c83f6e54b6bf01db77947f4ab980a9fe937b6ee data/c/tags/item/ingots/niobium_hot.json
+06fc09b22c43baa7c8184eae573a92a42962c3d9 data/c/tags/item/ingots/osmic-brass.json
+aaad669db730cefa26a38c74c1ee85f26fc5b258 data/c/tags/item/ingots/osmic-brass_hot.json
 9eb19d01461e53a9511dd93b33c3a864b7f4b2af data/c/tags/item/ingots/osmium.json
 5b213416d0bce7e1f9bf571bf1f4f03580dbe1d8 data/c/tags/item/ingots/osmium_hot.json
 fc5412e5d88d2cbbb54577e94ad8d2996f68e5a3 data/c/tags/item/ingots/palladium.json
@@ -242,6 +255,10 @@ c81f4e22d2710a9f91fa2b3bae8b32b2f0ccb323 data/c/tags/item/ingots/platinum.json
 0d5f8c02e5d0dfe6d4c2cdf933a9805f503cba8b data/c/tags/item/ingots/platinum_hot.json
 33d9b7d700e197612fe3e7425bce85bf700bb329 data/c/tags/item/ingots/potassium.json
 67c8940e2dcf357e5c43300686b4d3ba108b1264 data/c/tags/item/ingots/potassium_hot.json
+3bcef414f9b157cb51ec002057b10173875f1b09 data/c/tags/item/ingots/refined_glowstone.json
+524b1f8504319a44698bd129a148ca5484a2b87d data/c/tags/item/ingots/refined_glowstone_hot.json
+e64d6d8488b046f479136ae6785292d7eb1f3b9e data/c/tags/item/ingots/refined_obsidian.json
+ffb3d995d65540cbe0dea2f14a2ea9765afe3761 data/c/tags/item/ingots/refined_obsidian_hot.json
 4479d7adc66820d65b6208a0d68c7ec4ff8e2e2b data/c/tags/item/ingots/signalum.json
 725faeaf3b78b277f0bd74c5b0625953699a2f4a data/c/tags/item/ingots/signalum_hot.json
 6b413388cba075712968b2fe52103218ceec755a data/c/tags/item/ingots/silicon.json
@@ -267,7 +284,7 @@ ce99d0f6d8a998ffc095d809b472c34f8dbf493f data/c/tags/item/ingots/tungsten.json
 58c6b3525a5f0f1fddb1038db24cfdb1ab5bf29d data/c/tags/item/ingots/uranium.json
 41cb2d3c6e03445b4c97e9591f6ac9b5aa33d1a5 data/c/tags/item/ingots/uranium_hot.json
 a009aa5141c57f7e60ff447b0bd4e83e10d08d4a data/c/tags/item/ingots/zinc.json
-312fd0692497f5ec2fa697e5e7c77bd96fb51434 data/c/tags/item/long_rods.json
+ba17822227f5e331bcc84d6a79e9f6b59dec47a6 data/c/tags/item/long_rods.json
 9333b3851c180d6c60c33a7934ca5d130684ac7c data/c/tags/item/long_rods/aluminum.json
 67ed3f63c2611b6e8eb0f08dd240d490d983cee8 data/c/tags/item/long_rods/boron.json
 52f44cd2778dff44c371eda09fd136e7bd128977 data/c/tags/item/long_rods/copper.json
@@ -282,12 +299,14 @@ e7b4c86781cde23a482137f50310a047296e7f5a data/c/tags/item/long_rods/magnesium.js
 ee7d396252b5eccd26f9c0d4fbcad595e9141d9c data/c/tags/item/long_rods/netherite.json
 982e1a849826f10c3dac98ca89006ddf1146c6f3 data/c/tags/item/long_rods/neutronium.json
 eaa99829d90d2db0deb91cd5e2a5d0e7fc9b06f0 data/c/tags/item/long_rods/osmium.json
+f5ee7e33b3e775a7c3750081e1100737ace43d1f data/c/tags/item/long_rods/refined_glowstone.json
+8a94b99ed04831edc384a669f06036063b024dc6 data/c/tags/item/long_rods/refined_obsidian.json
 5248b599caf89e5e8daf220796bdf6a1583a2639 data/c/tags/item/long_rods/signalum.json
 d3f7858ac956c661e2228c27dc275b8b7b09550f data/c/tags/item/long_rods/stainless_steel.json
 f29206f191ed3d8b424526aca6c4046b53c02d27 data/c/tags/item/long_rods/steel.json
 7faf87ee6079792104d9d3fea8cf0ad4e92d536f data/c/tags/item/long_rods/thorium.json
 16091c82808be2de7c8b7f659611ef105cced7c9 data/c/tags/item/long_rods/uranium.json
-b8d420d82bebf0a108b40a1df73d5708dabf07a7 data/c/tags/item/nuggets.json
+c82c96efca063d549caa201ce869826c220e8451 data/c/tags/item/nuggets.json
 1a607e562469397f1ea0a36278a7e3cef551e9c2 data/c/tags/item/nuggets/aluminum.json
 632d6a90fea4ba7a30427696a944d7d4c94058ee data/c/tags/item/nuggets/awakened_draconium.json
 63a6647734ed630171ff4dbc95bcb843c6cabeb6 data/c/tags/item/nuggets/beryllium.json
@@ -319,10 +338,13 @@ f9c7fc713be8c2a1fbc2689b71decf1eebf51fc6 data/c/tags/item/nuggets/manganese.json
 942371beb2db0dba96ad300e9cf38cc8d6e97de5 data/c/tags/item/nuggets/netherite.json
 e0b14ddc159e25531fe93af0c6d9480cd021b011 data/c/tags/item/nuggets/neutronium.json
 7f6e2dde6889841ac790f89735a527174d0560d4 data/c/tags/item/nuggets/nickel.json
+e5c32adaae65a6932846713e181bdac7753ba554 data/c/tags/item/nuggets/osmic-brass.json
 b168eb608fb9e8a995f1891e25f7b74589bc54cb data/c/tags/item/nuggets/osmium.json
 1e85b1ef808d1a0e6848ae808ca3e7e8e3d69094 data/c/tags/item/nuggets/palladium.json
 45b0653c55573526ca52e8eac7a80f1618df8e66 data/c/tags/item/nuggets/platinum.json
 ddd2188d1815d4bfdacb3f7b022ee594b521c8fa data/c/tags/item/nuggets/potassium.json
+c6c403376ac3aa50ee6eded8ed1d6a648efa0a3f data/c/tags/item/nuggets/refined_glowstone.json
+536b5c18586f10c3acdd00d7914233f608c5ac35 data/c/tags/item/nuggets/refined_obsidian.json
 bb7ec893deecd5efd7ccca292fda001409ae175b data/c/tags/item/nuggets/signalum.json
 29900de8f340e4471878458a18f8d91a0a81671b data/c/tags/item/nuggets/silicon.json
 f1cbab62428e44277cb7f9ae22312170c50fae0a data/c/tags/item/nuggets/silver.json
@@ -337,7 +359,7 @@ a2d7066cd8917bbb2c61c7b8da465227621f67fa data/c/tags/item/nuggets/titanium.json
 abd62d1929a9ce5add8605afba0283c2669bc490 data/c/tags/item/nuggets/tungsten.json
 063af0869264b0798302e6e6925379af33193c1a data/c/tags/item/nuggets/uranium.json
 cfa0d66522ef8b6b8b31b263a0d2402422041aca data/c/tags/item/nuggets/zinc.json
-f8b443718224b6dbbc62ba328b889631264d9151 data/c/tags/item/plates.json
+e60fb3c630a3d168dad2c25c9d9c25f1ac0149f2 data/c/tags/item/plates.json
 6c717eac0c5a56c1912c393c6f3c462c0c518fa2 data/c/tags/item/plates/aluminum.json
 22ca6c919aa9c130d80ed88666c3811ce0c7396f data/c/tags/item/plates/awakened_draconium.json
 2e3512af3c57c3c58495e9fc12b719cdfc235dfc data/c/tags/item/plates/beryllium.json
@@ -369,10 +391,13 @@ c7d1090197aa994471f11c217d73de6dad28241e data/c/tags/item/plates/manganese.json
 f415fb7d72b3031896b2624eedea6360de8da246 data/c/tags/item/plates/netherite.json
 55bf3391b61d8894e763e3d539e2b0972c55e983 data/c/tags/item/plates/neutronium.json
 eac143c6214e7207c30cae01f59c09f076d2e0dd data/c/tags/item/plates/nickel.json
+0f14c7b6c32a6cbfdfa242fde13997036ff66292 data/c/tags/item/plates/osmic-brass.json
 73ad7dcd13613662dc5dcbdc789c999d9d7d56b5 data/c/tags/item/plates/osmium.json
 a82b64ce28333d033cad323e34449142521c0413 data/c/tags/item/plates/palladium.json
 0781c2918b4c23ee8e822598f334ff9751c37ce2 data/c/tags/item/plates/platinum.json
 c9275a2b861925741c5e5fe4fe14298eea5e2d50 data/c/tags/item/plates/potassium.json
+b935a0ba617b4619a252b05350a6a197bda353ee data/c/tags/item/plates/refined_glowstone.json
+4de21624b509dce5bb31fd51e4a0eea9b943f209 data/c/tags/item/plates/refined_obsidian.json
 76a112dd30787731983084ac4d40c0aff9529ffc data/c/tags/item/plates/signalum.json
 8b6848d027a1222bc912a6aa337cbd5c3b13cc9e data/c/tags/item/plates/silicon.json
 df426cfbee9f8017d7ec9603bdba261faae4c1c6 data/c/tags/item/plates/silver.json
@@ -387,7 +412,7 @@ d7d04c7fbd1290d8f5e3589daf1909ef9bde2f6b data/c/tags/item/plates/tough_alloy.jso
 fd5fdedf345c0b504f74382cb65de37af2df2afa data/c/tags/item/plates/tungsten.json
 0fee03dfbc035929881047d92595a49abfada232 data/c/tags/item/plates/uranium.json
 0c9602196f9bfce7d58339f265110e60f05904c7 data/c/tags/item/plates/zinc.json
-0c832d95bdbf2cd05f2808b238e5e979eea9c0c7 data/c/tags/item/rods.json
+b7264be3e1fc80d141e94aae35dd87c38072584e data/c/tags/item/rods.json
 b276646e95b20ac5e83e3e37cb4fa3a71f62cc6b data/c/tags/item/rods/aluminum.json
 d35b92204086a231fed162a47f80db62ac34d65f data/c/tags/item/rods/awakened_draconium.json
 be879e76e5f6883354eabd07b2a7784844cfca82 data/c/tags/item/rods/beryllium.json
@@ -419,10 +444,13 @@ ff3931c059ec19699ab751aa557e3324ca51f4dd data/c/tags/item/rods/lumium.json
 ba364944a18e6fae4080879a352e63c7156f3a56 data/c/tags/item/rods/netherite.json
 d78249cfac3d2dce78e11ede2702ed0aa27cf89d data/c/tags/item/rods/neutronium.json
 1507c1eefc82eed2ebff04f55065c547bd62deae data/c/tags/item/rods/nickel.json
+de24828357fa170dd1d4193f9f12776b939fc94d data/c/tags/item/rods/osmic-brass.json
 7cafb7892253749917574372058169e05f6ab2a7 data/c/tags/item/rods/osmium.json
 ab03b29232293b28afffe54f72c9b800235f1d23 data/c/tags/item/rods/palladium.json
 29a0925518ccae8171f67fb0ce97b694aa4b72ac data/c/tags/item/rods/platinum.json
 bff2518ace1638da7e18292672a419ff85921272 data/c/tags/item/rods/potassium.json
+67d90e38daed6817b31419b1e97020f67f35b499 data/c/tags/item/rods/refined_glowstone.json
+5bbe9630e0822bf4ae9b479ebf699982a931b5b6 data/c/tags/item/rods/refined_obsidian.json
 a1c79bef326e967c714fe4b47d2e6336c5273052 data/c/tags/item/rods/signalum.json
 1ae7acf546b094ba8603bed1bf436648f324c76f data/c/tags/item/rods/silicon.json
 9cfebe646e0a587e3e12f89c5953906be2e528f7 data/c/tags/item/rods/silver.json
@@ -437,7 +465,7 @@ d61e4d53c861b22ab2667aeb9629433b0327aba5 data/c/tags/item/rods/tough_alloy.json
 9f014a14155f00ec62c1da61e87077a209c51c97 data/c/tags/item/rods/tungsten.json
 2c6e4e065feb5a4ace310017d8f8d938af9ca76e data/c/tags/item/rods/uranium.json
 6bfa1c83223d44fac82384c42b7234c6991411e0 data/c/tags/item/rods/zinc.json
-7bb09bc7affdc6f5791f99f61e510b849e1a00ca data/c/tags/item/screws.json
+a2210b1d6e07d561e33bf76161afa477141ffdef data/c/tags/item/screws.json
 bc027a3293e70cad180e1aeb8f45796892c04ea4 data/c/tags/item/screws/aluminum.json
 0bec2eca1c40609cd8eff9fc28f688e8db3a160e data/c/tags/item/screws/boron.json
 36f3dd11c8a79153e2c691f57db51c861d1e3251 data/c/tags/item/screws/copper.json
@@ -452,6 +480,8 @@ c9a32330fc21f564e3108da5409b9479e4d91188 data/c/tags/item/screws/magnesium.json
 125c1d4b124506a18d753237d457f549b19e24f9 data/c/tags/item/screws/netherite.json
 d0f656af7f91e304d826371118e347eea0d30bff data/c/tags/item/screws/neutronium.json
 a3c7e603e260d0a59321a2dac39165d13c2dace9 data/c/tags/item/screws/osmium.json
+890249f185ffb85aa1a26401dc18025c46f92d90 data/c/tags/item/screws/refined_glowstone.json
+7f401efe1fab365e6a621fccde0bbe5afb4ae925 data/c/tags/item/screws/refined_obsidian.json
 5a2aa2b9376b5c7847438f4dcd78a6d308d47962 data/c/tags/item/screws/signalum.json
 6052f660f17a4891537fea57580bbf7ec9cf9de4 data/c/tags/item/screws/stainless_steel.json
 f4a169e28fdc9050401edb7a5c2982f35a0bc94e data/c/tags/item/screws/steel.json

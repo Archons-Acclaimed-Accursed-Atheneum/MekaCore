@@ -1,6 +1,8 @@
 package org.aaaa.mekacore.datagen;
 
+import net.minecraft.core.registries.Registries;
 import net.minecraft.data.tags.TagsProvider;
+import net.minecraft.tags.TagKey;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
@@ -11,7 +13,12 @@ import net.neoforged.neoforge.common.data.ExistingFileHelper;
 import net.minecraft.data.tags.ItemTagsProvider;
 import net.neoforged.neoforge.registries.DeferredItem;
 import org.aaaa.mekacore.Mekacore;
+import org.aaaa.mekacore.registry.MekaBlocks;
 import org.aaaa.mekacore.registry.MekaItems;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.tags.TagKey;
+import net.minecraft.world.item.Item;
 
 import java.util.Map;
 import java.util.concurrent.CompletableFuture;
@@ -44,6 +51,12 @@ public class MekaItemTagsProvider extends ItemTagsProvider {
         super(output, lookupProvider, blockTags, Mekacore.MODID, existingFileHelper);
     }
 
+    private static final TagKey<Item> ACCESSORIES_HAT =
+            TagKey.create(
+                    Registries.ITEM,
+                    ResourceLocation.fromNamespaceAndPath("accessories", "hat")
+            );
+
     @Override
     protected void addTags(HolderLookup.Provider provider) {
         for (Map.Entry<String, DeferredItem<Item>> entry : MekaItems.MATERIAL_ITEMS.entrySet()) {
@@ -57,6 +70,7 @@ public class MekaItemTagsProvider extends ItemTagsProvider {
                 }
             }
         }
+        tag(ACCESSORIES_HAT).add(MekaBlocks.DARREL_ITEM.get());
     }
 
     private void addMaterialTag(String category, String key, String suffix, Item item) {

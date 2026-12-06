@@ -1,5 +1,6 @@
 {
   "values": [
+    "mekacore:refined_glowstone_plate",
     "mekacore:invar_plate",
     "mekacore:uranium_plate",
     "mekacore:carbon_plate",
@@ -11,6 +12,7 @@
     "mekacore:magnesium_plate",
     "mekacore:electrum_plate",
     "mekacore:constantan_plate",
+    "mekacore:refined_obsidian_plate",
     "mekacore:chromium_plate",
     "mekacore:iridium_plate",
     "mekacore:netherite_plate",
@@ -40,6 +42,7 @@
     "mekacore:hard_carbon_plate",
     "mekacore:stainless_steel_plate",
     "mekacore:tungsten_plate",
+    "mekacore:osmic-brass_plate",
     "mekacore:calcium_plate",
     "mekacore:thorium_plate",
     "mekacore:beryllium_plate",

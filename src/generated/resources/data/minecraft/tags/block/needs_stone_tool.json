@@ -23,6 +23,7 @@
     "mekacore:constantan_block",
     "mekacore:calcium_block",
     "mekacore:potassium_block",
+    "mekacore:refined_obsidian_block",
     "mekacore:boron_block",
     "mekacore:bronze_block",
     "mekacore:sodium_block",
@@ -31,6 +32,8 @@
     "mekacore:chromium_block",
     "mekacore:manganese_block",
     "mekacore:silver_block",
-    "mekacore:beryllium_block"
+    "mekacore:beryllium_block",
+    "mekacore:osmic-brass_block",
+    "mekacore:refined_glowstone_block"
   ]
 }

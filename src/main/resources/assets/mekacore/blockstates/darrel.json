@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mekacore:block/darrel"
+    },
+    "facing=east": {
+      "model": "mekacore:block/darrel",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mekacore:block/darrel",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mekacore:block/darrel",
+      "y": 270
+    }
+  }
+}

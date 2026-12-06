@@ -1,5 +1,6 @@
 {
   "values": [
+    "mekacore:refined_obsidian_long_rod",
     "mekacore:iridium_long_rod",
     "mekacore:gold_long_rod",
     "mekacore:igneous_alloy_long_rod",
@@ -7,6 +8,7 @@
     "mekacore:netherite_long_rod",
     "mekacore:uranium_long_rod",
     "mekacore:magnesium_long_rod",
+    "mekacore:refined_glowstone_long_rod",
     "mekacore:thorium_long_rod",
     "mekacore:iron_long_rod",
     "mekacore:signalum_long_rod",

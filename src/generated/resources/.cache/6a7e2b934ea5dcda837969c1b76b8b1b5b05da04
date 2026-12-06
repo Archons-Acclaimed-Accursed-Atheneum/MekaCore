@@ -1,4 +1,4 @@
-// 1.21.1	2026-12-06T12:44:16.9048192	Tags for minecraft:block mod id mekacore
+// 1.21.1	2026-12-06T17:10:28.056892557	Tags for minecraft:block mod id mekacore
 259aaf202d61e34b1891b77640fc0d99c074c6ab data/c/tags/block/storage_blocks/aluminum.json
 72965482fb67c5713640626ded56f300acbacb51 data/c/tags/block/storage_blocks/awakened_draconium.json
 41adc76c4e4736a69b7cff05c12c8bd1477aa136 data/c/tags/block/storage_blocks/beryllium.json
@@ -30,10 +30,13 @@ ae0dabd1015145869d44b94f3bb2f5ba3813b80b data/c/tags/block/storage_blocks/mangan
 203f8f4ef9981f2fa3b11401ef8d36e473bac039 data/c/tags/block/storage_blocks/netherite.json
 38609b633663620e9e2c7e31061df79d1917fdf1 data/c/tags/block/storage_blocks/neutronium.json
 ce49a3b518961e6a870361fc41a836fb08725803 data/c/tags/block/storage_blocks/nickel.json
+61de412ce777a511522867ac0383c9b90ce490a4 data/c/tags/block/storage_blocks/osmic-brass.json
 a79cdac6a1efaa3869b54b0d0ff16b910f72d861 data/c/tags/block/storage_blocks/osmium.json
 47c53b197bf3931ed648658954a7c7c322b344ee data/c/tags/block/storage_blocks/palladium.json
 e278e65275e7e6e460f4dd763ffc9c26a74256f4 data/c/tags/block/storage_blocks/platinum.json
 cb8fff564595c38d327946c199fb9d544c171fa9 data/c/tags/block/storage_blocks/potassium.json
+941bbaf239fc378924ce36c2ad6d7666a6f1219d data/c/tags/block/storage_blocks/refined_glowstone.json
+c67b88ea4f52a820552c1a6eecfb5e460e5afea6 data/c/tags/block/storage_blocks/refined_obsidian.json
 e1d55bf2f4661cc2daf2728e3780d6fb0efd4f30 data/c/tags/block/storage_blocks/signalum.json
 3dec814abbb2b9a3a7f4e98dc404ef97b6b51254 data/c/tags/block/storage_blocks/silicon.json
 19416141c5bfd5cd433338ce218eed8714993a49 data/c/tags/block/storage_blocks/silver.json
@@ -48,7 +51,7 @@ f7ceb0e1d140fa488dee66a2888ae86714d299be data/c/tags/block/storage_blocks/titani
 f627bc0ac0cd4251abd3e659e9072b4bd2ce9ff5 data/c/tags/block/storage_blocks/tungsten.json
 437559d848e1f627aedd11797d8b562a58d8a952 data/c/tags/block/storage_blocks/uranium.json
 7fcc8bda792f3c1bc0706aeaefe1f3ab3d5b0ae8 data/c/tags/block/storage_blocks/zinc.json
-cc6f4a6025d99d1c48a7c81c6565c82638dcd827 data/minecraft/tags/block/mineable/pickaxe.json
+791f519f9035308c0c1c3be3338bd428c4eeab54 data/minecraft/tags/block/mineable/pickaxe.json
 80af47dd300efa0b95fd6fd0bdced63735bf62f0 data/minecraft/tags/block/needs_diamond_tool.json
 cc89c85a8b23c61e2f37ef98b13af372e6492575 data/minecraft/tags/block/needs_iron_tool.json
-2ecc9e094c102a096f19fb4aa06c69ebdda43e59 data/minecraft/tags/block/needs_stone_tool.json
+c58dab39fdd96c73cb129ae3b8ab8a3ff2bc41bc data/minecraft/tags/block/needs_stone_tool.json

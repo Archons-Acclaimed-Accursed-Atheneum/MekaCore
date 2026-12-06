@@ -6,6 +6,7 @@
     "mekacore:uranium_gear",
     "mekacore:aluminum_gear",
     "mekacore:iridium_gear",
+    "mekacore:refined_obsidian_gear",
     "mekacore:osmium_gear",
     "mekacore:thorium_gear",
     "mekacore:magnesium_gear",
@@ -18,6 +19,7 @@
     "mekacore:netherite_gear",
     "mekacore:copper_gear",
     "mekacore:boron_gear",
+    "mekacore:refined_glowstone_gear",
     "mekacore:steel_gear"
   ]
 }
