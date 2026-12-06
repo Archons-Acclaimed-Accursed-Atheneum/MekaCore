@@ -1,0 +1,6 @@
+{
+  "parent": "neoforge:item/bucket",
+  "flip_gas": false,
+  "fluid": "mekacore:molten_niobium",
+  "loader": "neoforge:fluid_container"
+}

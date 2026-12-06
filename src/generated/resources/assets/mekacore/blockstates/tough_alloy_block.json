@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "mekacore:block/tough_alloy_block"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "mekacore:block/thorium_block"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "neoforge:item/bucket",
+  "flip_gas": false,
+  "fluid": "mekacore:molten_hard_carbon",
+  "loader": "neoforge:fluid_container"
+}

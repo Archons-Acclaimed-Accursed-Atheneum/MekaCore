@@ -1,0 +1,23 @@
+{
+  "values": [
+    "mekacore:iridium_screw",
+    "mekacore:copper_screw",
+    "mekacore:neutronium_screw",
+    "mekacore:enderium_screw",
+    "mekacore:steel_screw",
+    "mekacore:lumium_screw",
+    "mekacore:iron_screw",
+    "mekacore:stainless_steel_screw",
+    "mekacore:signalum_screw",
+    "mekacore:lithium_screw",
+    "mekacore:aluminum_screw",
+    "mekacore:thorium_screw",
+    "mekacore:magnesium_screw",
+    "mekacore:boron_screw",
+    "mekacore:osmium_screw",
+    "mekacore:uranium_screw",
+    "mekacore:gold_screw",
+    "mekacore:igneous_alloy_screw",
+    "mekacore:netherite_screw"
+  ]
+}

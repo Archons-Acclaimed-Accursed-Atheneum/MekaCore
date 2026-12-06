@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "mekacore:block/osmium_block"
+    }
+  }
+}

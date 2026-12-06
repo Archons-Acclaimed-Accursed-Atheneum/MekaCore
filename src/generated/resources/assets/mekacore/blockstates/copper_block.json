@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "mekacore:block/copper_block"
+    }
+  }
+}

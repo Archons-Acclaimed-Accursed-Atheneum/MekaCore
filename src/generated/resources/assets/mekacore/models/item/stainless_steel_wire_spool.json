@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "mekacore:item/sets/shiny/wire",
+    "layer1": "mekacore:item/wire_spool_overlay"
+  }
+}

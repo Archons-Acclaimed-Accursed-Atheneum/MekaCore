@@ -1,0 +1,11 @@
+{
+  "values": [
+    "mekacore:extreme_block",
+    "mekacore:awakened_draconium_block",
+    "mekacore:tough_alloy_block",
+    "mekacore:draconium_block",
+    "mekacore:hard_carbon_block",
+    "mekacore:neutronium_block",
+    "mekacore:thermoconducting_block"
+  ]
+}

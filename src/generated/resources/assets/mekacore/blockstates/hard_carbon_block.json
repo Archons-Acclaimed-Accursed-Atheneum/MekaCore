@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "mekacore:block/hard_carbon_block"
+    }
+  }
+}

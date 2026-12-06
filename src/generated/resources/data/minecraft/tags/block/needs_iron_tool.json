@@ -1,0 +1,14 @@
+{
+  "values": [
+    "mekacore:iridium_block",
+    "mekacore:enderium_block",
+    "mekacore:ferroboron_block",
+    "mekacore:osmium_block",
+    "mekacore:titanium_block",
+    "mekacore:uranium_block",
+    "mekacore:palladium_block",
+    "mekacore:signalum_block",
+    "mekacore:platinum_block",
+    "mekacore:lumium_block"
+  ]
+}

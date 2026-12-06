@@ -1,0 +1,9 @@
+{
+    "sources": [
+        {
+            "type": "directory",
+            "source": "item/sets",
+            "prefix": "item/sets/"
+        }
+    ]
+}

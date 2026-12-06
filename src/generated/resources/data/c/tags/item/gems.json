@@ -1,0 +1,11 @@
+{
+  "values": [
+    "mekacore:diamond_gem",
+    "mekacore:quartz_gem",
+    "mekacore:pyrochlore_gem",
+    "mekacore:pyrite_gem",
+    "mekacore:ruby_gem",
+    "mekacore:coal_gem",
+    "mekacore:niter_gem"
+  ]
+}

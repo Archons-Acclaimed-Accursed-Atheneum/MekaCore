@@ -1,0 +1,23 @@
+{
+  "values": [
+    "mekacore:osmium_bolt",
+    "mekacore:thorium_bolt",
+    "mekacore:magnesium_bolt",
+    "mekacore:gold_bolt",
+    "mekacore:lumium_bolt",
+    "mekacore:iron_bolt",
+    "mekacore:steel_bolt",
+    "mekacore:stainless_steel_bolt",
+    "mekacore:iridium_bolt",
+    "mekacore:signalum_bolt",
+    "mekacore:neutronium_bolt",
+    "mekacore:netherite_bolt",
+    "mekacore:copper_bolt",
+    "mekacore:boron_bolt",
+    "mekacore:lithium_bolt",
+    "mekacore:enderium_bolt",
+    "mekacore:igneous_alloy_bolt",
+    "mekacore:uranium_bolt",
+    "mekacore:aluminum_bolt"
+  ]
+}

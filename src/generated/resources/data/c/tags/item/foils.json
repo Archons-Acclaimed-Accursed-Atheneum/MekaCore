@@ -1,0 +1,10 @@
+{
+  "values": [
+    "mekacore:copper_foil",
+    "mekacore:steel_foil",
+    "mekacore:aluminum_foil",
+    "mekacore:stainless_steel_foil",
+    "mekacore:gold_foil",
+    "mekacore:iron_foil"
+  ]
+}

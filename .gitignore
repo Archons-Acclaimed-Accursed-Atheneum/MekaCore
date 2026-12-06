@@ -1,0 +1,16 @@
+
+# Gradle
+.gradle/
+build/
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Minecraft development runs
+run/
+
+# Operating system junk
+.DS_Store
+Thumbs.db

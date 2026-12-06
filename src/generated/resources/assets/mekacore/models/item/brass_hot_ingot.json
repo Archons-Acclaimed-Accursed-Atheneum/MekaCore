@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "mekacore:item/sets/shiny/ingot",
+    "layer1": "mekacore:item/sets/shiny/hot_overlay"
+  }
+}

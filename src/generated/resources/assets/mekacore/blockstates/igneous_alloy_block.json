@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "mekacore:block/igneous_alloy_block"
+    }
+  }
+}

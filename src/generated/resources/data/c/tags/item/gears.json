@@ -1,0 +1,23 @@
+{
+  "values": [
+    "mekacore:lithium_gear",
+    "mekacore:stainless_steel_gear",
+    "mekacore:neutronium_gear",
+    "mekacore:uranium_gear",
+    "mekacore:aluminum_gear",
+    "mekacore:iridium_gear",
+    "mekacore:osmium_gear",
+    "mekacore:thorium_gear",
+    "mekacore:magnesium_gear",
+    "mekacore:gold_gear",
+    "mekacore:lumium_gear",
+    "mekacore:enderium_gear",
+    "mekacore:iron_gear",
+    "mekacore:igneous_alloy_gear",
+    "mekacore:signalum_gear",
+    "mekacore:netherite_gear",
+    "mekacore:copper_gear",
+    "mekacore:boron_gear",
+    "mekacore:steel_gear"
+  ]
+}

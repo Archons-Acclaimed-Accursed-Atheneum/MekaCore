@@ -1,0 +1,10 @@
+{
+  "values": [
+    "mekacore:copper_wire",
+    "mekacore:aluminum_wire",
+    "mekacore:steel_wire",
+    "mekacore:gold_wire",
+    "mekacore:stainless_steel_wire",
+    "mekacore:iron_wire"
+  ]
+}
